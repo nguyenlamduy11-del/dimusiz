@@ -12,7 +12,7 @@
   </a>
 </p>
 
-<p align="center"><a href="#english">English below</a></p>
+<p align="center"><a href="#cài-đặt">Hướng dẫn cài đặt</a> &nbsp; <a href="#english">English below</a></p>
 
 ![Trang chủ Dimusiz, cột bên phải hiện bài đang phát, album và nghệ sĩ](docs/home.jpg)
 
@@ -54,11 +54,49 @@ Dán link một playlist hoặc album công khai, app tìm từng bài và tạo
 
 ## Cài đặt
 
-Cần Windows 10 trở lên, bản 64 bit.
+Cần Windows 10 trở lên, bản 64 bit. Các hình dưới đây là hình minh hoạ, cửa sổ trên máy bạn có thể khác đôi chút. Máy dùng tiếng Việt có thể hiện tên nút bằng tiếng Việt.
 
-1. Bấm nút **Tải cho Windows** ở trên. Trong trang mở ra, ở mục **Assets**, bấm vào file `Dimusiz-Setup-….exe`.
-2. Mở file vừa tải. Nếu Windows hiện bảng "Windows protected your PC", bấm **More info** rồi **Run anyway**. Bảng này hiện vì app chưa có chữ ký số. Trên vài máy Windows 11, tính năng Smart App Control có thể chặn hẳn và không có nút Run anyway; máy đó hiện chưa cài được Dimusiz.
-3. Từ đó về sau app tự kiểm tra bản mới. Khi tải xong, app hiện nút **Restart and update**.
+### Bước 1: Tải file cài đặt
+
+Mở [trang tải Dimusiz](https://github.com/nguyenlamduy11-del/dimusiz/releases/latest), kéo xuống mục **Assets** rồi bấm vào file có đuôi `.exe`. Các file còn lại không cần tải.
+
+<img src="docs/cai-1.png" width="560" alt="Mục Assets, dòng Dimusiz-Setup đuôi .exe được đánh dấu là dòng cần bấm">
+
+Nếu trình duyệt Edge báo file này ít người tải: bấm dấu ba chấm cạnh file, chọn **Keep**, bấm **Show more**, rồi chọn **Keep anyway**.
+
+### Bước 2: Mở file và cho phép chạy
+
+Mở file vừa tải trong thư mục Downloads. Windows có thể hiện một bảng xanh. Bảng này hiện vì Dimusiz chưa có chữ ký số, tức là Windows chưa biết ai làm ra app. Chỉ bấm tiếp khi bạn tải file từ đúng trang này.
+
+Bấm chữ **More info**:
+
+<img src="docs/cai-2.png" width="560" alt="Bảng xanh Windows protected your PC, chữ More info được đánh dấu">
+
+Rồi bấm nút **Run anyway** vừa hiện ra:
+
+<img src="docs/cai-3.png" width="560" alt="Bảng xanh sau khi bấm More info, nút Run anyway được đánh dấu">
+
+### Bước 3: Cài đặt
+
+1. Chọn **Only for me**, rồi bấm **Next** (Tiến).
+2. Màn hình tiếp theo hỏi nơi lưu app. Để nguyên và bấm **Install** (Cài đặt).
+3. Khi cài xong, bấm **Finish** (Hoàn thành). Dimusiz sẽ tự mở.
+
+<img src="docs/cai-4.png" width="560" alt="Cửa sổ cài đặt, dòng Only for me và nút Next được đánh dấu">
+
+### Cập nhật
+
+Bạn chỉ cần cài một lần. App tự tải bản mới, khi tải xong sẽ hiện nút **Restart and update** để bạn bấm.
+
+### Nếu không cài được
+
+- **Không thấy nút Run anyway:** máy có thể đang bật Smart App Control của Windows 11, tính năng này chặn các app chưa có chữ ký số. Máy đó hiện chưa cài được Dimusiz. Đừng tắt tính năng bảo vệ này chỉ để cài app.
+- **Máy của công ty hoặc trường học:** người quản lý máy có thể đã chặn việc cài app lạ. Hãy hỏi họ trước.
+- **Lỗi khác:** chụp màn hình rồi gửi ở mục [Issues](https://github.com/nguyenlamduy11-del/dimusiz/issues).
+
+### Gỡ app
+
+Mở **Settings** của Windows, vào **Apps**, tìm Dimusiz trong danh sách rồi chọn **Uninstall**.
 
 ## Cần biết trước
 
@@ -84,6 +122,6 @@ Dimusiz is a music player for Windows that plays from YouTube Music. No account 
 - Import of public Spotify playlists and albums
 - Updates that download by themselves
 
-**Install:** open the [latest release](https://github.com/nguyenlamduy11-del/dimusiz/releases/latest), download the `.exe` under Assets and run it (Windows 10 or later, 64 bit). If Windows shows "Windows protected your PC", choose More info, then Run anyway. The app is not code signed yet.
+**Install:** open the [latest release](https://github.com/nguyenlamduy11-del/dimusiz/releases/latest), download the `.exe` under Assets and run it (Windows 10 or later, 64 bit). If Windows shows "Windows protected your PC", choose More info, then Run anyway. The app is not code signed yet, so PCs with Smart App Control turned on may block it completely. In the installer, choose Only for me, then Next, Install and Finish.
 
 Dimusiz is an unofficial player. It is not made or endorsed by YouTube, Google or Spotify.
