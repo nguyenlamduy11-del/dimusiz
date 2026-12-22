@@ -4,7 +4,7 @@
 
 <h1 align="center">Dimusiz</h1>
 
-<p align="center">Nghe nhạc không quảng cáo trên Windows, lấy nhạc từ YouTube Music.<br>Mở lên là nghe, không cần tạo tài khoản.</p>
+<p align="center">App nghe nhạc cho Windows, lấy nhạc từ YouTube Music.<br>Mở lên là nghe, không cần tạo tài khoản.</p>
 
 <p align="center">
   <a href="https://github.com/nguyenlamduy11-del/dimusiz/releases/latest">
@@ -21,10 +21,6 @@
 Dimusiz bắt đầu từ một nhu cầu đơn giản: một chỗ nghe nhạc gọn gàng trên máy tính, giữ được playlist của mình và chia sẻ được cho bạn bè. Playlist, bài đã thích và lịch sử nghe nằm ngay trên máy bạn.
 
 ## Có gì trong app
-
-### Nghe nhạc không quảng cáo
-
-Bài này nối bài kia, không có quảng cáo chen giữa. App cũng không gắn banner hay cửa sổ quảng cáo nào.
 
 ### Biết mình đang nghe gì
 
@@ -61,14 +57,14 @@ Dán link một playlist hoặc album công khai, app tìm từng bài và tạo
 Cần Windows 10 trở lên, bản 64 bit.
 
 1. Bấm nút **Tải cho Windows** ở trên. Trong trang mở ra, ở mục **Assets**, bấm vào file `Dimusiz-Setup-….exe`.
-2. Mở file vừa tải. Nếu Windows hiện bảng "Windows protected your PC", bấm **More info** rồi **Run anyway**. Bảng này hiện vì app chưa có chữ ký số.
+2. Mở file vừa tải. Nếu Windows hiện bảng "Windows protected your PC", bấm **More info** rồi **Run anyway**. Bảng này hiện vì app chưa có chữ ký số. Trên vài máy Windows 11, tính năng Smart App Control có thể chặn hẳn và không có nút Run anyway; máy đó hiện chưa cài được Dimusiz.
 3. Từ đó về sau app tự kiểm tra bản mới. Khi tải xong, app hiện nút **Restart and update**.
 
 ## Cần biết trước
 
 - Dimusiz còn mới và chưa được thử trên nhiều máy Windows. Gặp lỗi thì báo ở mục [Issues](https://github.com/nguyenlamduy11-del/dimusiz/issues).
 - App cần có mạng để phát nhạc.
-- Vài bài app không tự phát được sẽ chuyển sang trình phát của YouTube. Lúc đó YouTube có thể chèn quảng cáo.
+- Vài bài app không tự phát được sẽ chuyển sang trình phát của YouTube.
 - Khi YouTube thay đổi cách hoạt động, app có thể ngừng phát cho tới khi có bản cập nhật.
 - Đây là app không chính thức, không do YouTube, Google hay Spotify làm ra hoặc bảo trợ. Ảnh bìa và tên bài trong ảnh chụp thuộc về chủ sở hữu của chúng.
 
@@ -80,9 +76,8 @@ Dimusiz dùng các thư viện mã nguồn mở [YouTube.js](https://github.com/
 
 <h2 id="english">English</h2>
 
-Dimusiz is a music player for Windows that plays from YouTube Music without ads. No account needed, and your library stays on your computer.
+Dimusiz is a music player for Windows that plays from YouTube Music. No account needed, and your library stays on your computer.
 
-- No ads between songs. The few songs that fall back to YouTube's own player may still show them
 - A side column with the current song, its album, its artist and what comes next
 - A queue you can reorder, playlists, liked songs and history
 - Lyrics that follow the music, when LRCLIB has them
