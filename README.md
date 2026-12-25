@@ -86,9 +86,9 @@ App tự cài, không hỏi gì thêm. Cài xong, Dimusiz tự mở và có bi�
 
 ### Cập nhật
 
-Bạn chỉ phải làm các bước trên một lần. Sau này app tự tải bản mới, tải xong sẽ hiện nút **Mở lại và cập nhật** để bạn bấm. Nếu máy không cho app tự cập nhật, app hiện nút **Tải file cài** để bạn tự tải về và mở lên.
+Bạn chỉ phải làm các bước trên một lần. Từ bản 1.4.1, app tải bản mới trong lúc bạn đang dùng, rồi tự cài vào lần mở app tiếp theo. Bạn không phải bấm gì. Nếu máy không cho app tự cập nhật, app hiện nút **Tải file cài** để bạn tự tải về và mở lên.
 
-Đang dùng bản 1.3.1 trở xuống mà không thấy app báo gì: tải lại file ở Bước 1 rồi mở lên. Playlist và bài đã thích vẫn còn nguyên.
+Đang dùng bản cũ hơn 1.4.1 mà không thấy app báo gì: tải lại file ở Bước 1 rồi mở lên. Playlist và bài đã thích vẫn còn nguyên.
 
 ### Nếu không cài được
 
@@ -124,7 +124,7 @@ Dimusiz is a music player for Windows that plays from YouTube Music. No account 
 - Downloads for listening without the internet
 - A full window player, playback speed, a sleep timer and listening stats
 - Import of Spotify playlists and albums, by link or CSV file
-- Updates that download by themselves
+- Updates that download and install by themselves
 
 **Install:** open the [latest release](https://github.com/nguyenlamduy11-del/dimusiz/releases/latest), download `Dimusiz-Setup.exe` under Assets and run it (Windows 10 or later, 64 bit). If Windows shows "Windows protected your PC", choose More info, then Run anyway. The app is not code signed yet, so PCs with Smart App Control turned on may block it completely. The app then installs and opens by itself.
 
