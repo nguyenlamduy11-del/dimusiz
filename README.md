@@ -30,25 +30,29 @@ Cột bên phải hiện bài đang phát, album, đôi nét về nghệ sĩ và
 
 ### Tự sắp hàng chờ và playlist
 
-Mở hàng chờ để đổi thứ tự hoặc bỏ bớt bài. Danh sách playlist bên trái xem được theo dòng hoặc theo ô ảnh lớn. Khi bạn phát một bài lẻ, app tự nối thêm những bài cùng kiểu.
+Bấm dấu cộng ở hàng bài hát hoặc thanh phát để thêm bài vào playlist, hoặc kéo bài thả vào playlist bên trái. Dưới mỗi playlist có ô tìm thêm bài. Hàng chờ thì kéo để đổi thứ tự. Khi bạn phát một bài lẻ, app tự nối thêm những bài cùng kiểu.
 
 ![Trang playlist, cột bên phải hiện hàng chờ](docs/playlist.jpg)
 
-### Lời bài hát chạy theo nhạc
+### Nghe toàn màn hình, lời chạy theo nhạc
 
-Bấm vào một câu để nhảy tới đúng đoạn đó. Lời lấy từ kho LRCLIB, nên có bài sẽ chưa có lời.
+Mở lời rồi bấm vào một câu để nhảy tới đúng đoạn đó. Lời lấy từ LRCLIB và LyricsPlus, nên có bài sẽ chưa có lời. Bạn cũng chỉnh được tốc độ phát và hẹn giờ tắt nhạc.
 
-![Lời bài hát, câu đang hát được làm sáng](docs/lyrics.jpg)
+![Trình phát toàn màn hình với ảnh bìa lớn và câu đang hát](docs/lyrics.jpg)
+
+### Tải về để nghe không cần mạng
+
+Chọn **Tải về** trong menu của bài, hoặc tải cả album và playlist. Bài đã tải nằm ở mục **Đã tải** bên trái.
 
 ### Tìm bài hát, album, nghệ sĩ
 
-Kết quả gồm cả bản phát hành chính thức lẫn bản thu chỉ có dạng video.
+Gõ vài chữ là app gợi ý bài hát và nghệ sĩ, bấm vào là nghe. Kết quả gồm cả bản phát hành chính thức lẫn bản thu chỉ có dạng video.
 
-![Kết quả tìm kiếm](docs/search.jpg)
+![Gợi ý bài hát và nghệ sĩ khi đang gõ tìm kiếm](docs/search.jpg)
 
 ### Mang playlist từ Spotify sang
 
-Dán link một playlist hoặc album công khai, app tìm từng bài và tạo playlist mới cho bạn. Playlist riêng tư thì app không đọc được.
+Dán link một playlist hoặc album công khai, app tìm từng bài và tạo playlist mới cho bạn. Playlist riêng tư hoặc bài đã thích thì xuất ra file CSV ở exportify.app rồi chọn file đó trong app.
 
 ![Trang cài đặt với mục nhập playlist từ Spotify](docs/settings.jpg)
 
@@ -82,7 +86,9 @@ App tự cài, không hỏi gì thêm. Cài xong, Dimusiz tự mở và có bi�
 
 ### Cập nhật
 
-Bạn chỉ phải làm các bước trên một lần. Sau này app tự tải bản mới, tải xong sẽ hiện nút **Mở lại và cập nhật** để bạn bấm.
+Bạn chỉ phải làm các bước trên một lần. Sau này app tự tải bản mới, tải xong sẽ hiện nút **Mở lại và cập nhật** để bạn bấm. Nếu máy không cho app tự cập nhật, app hiện nút **Tải file cài** để bạn tự tải về và mở lên.
+
+Đang dùng bản 1.3.1 trở xuống mà không thấy app báo gì: tải lại file ở Bước 1 rồi mở lên. Playlist và bài đã thích vẫn còn nguyên.
 
 ### Nếu không cài được
 
@@ -97,14 +103,14 @@ Mở **Settings** của Windows, vào **Apps**, tìm Dimusiz trong danh sách r�
 ## Cần biết trước
 
 - Dimusiz còn mới và chưa được thử trên nhiều máy Windows. Gặp lỗi thì báo ở mục [Issues](https://github.com/nguyenlamduy11-del/dimusiz/issues).
-- App cần có mạng để phát nhạc.
+- App cần có mạng để phát nhạc, trừ những bài bạn đã tải về.
 - Vài bài app không tự phát được sẽ chuyển sang trình phát của YouTube.
 - Khi YouTube thay đổi cách hoạt động, app có thể ngừng phát cho tới khi có bản cập nhật.
 - Đây là app không chính thức, không do YouTube, Google hay Spotify làm ra hoặc bảo trợ. Ảnh bìa và tên bài trong ảnh chụp thuộc về chủ sở hữu của chúng.
 
 ## Ghi công
 
-Dimusiz dùng các thư viện mã nguồn mở [YouTube.js](https://github.com/LuanRT/YouTube.js) và [BgUtils](https://github.com/LuanRT/BgUtils) của LuanRT, cùng [Electron](https://www.electronjs.org). Lời bài hát lấy từ [LRCLIB](https://lrclib.net). Giấy phép của từng thư viện nằm trong file [THIRD-PARTY.md](THIRD-PARTY.md).
+Dimusiz dùng các thư viện mã nguồn mở [YouTube.js](https://github.com/LuanRT/YouTube.js) và [BgUtils](https://github.com/LuanRT/BgUtils) của LuanRT, cùng [Electron](https://www.electronjs.org). Lời bài hát lấy từ [LRCLIB](https://lrclib.net) và LyricsPlus. Giấy phép của từng thư viện nằm trong file [THIRD-PARTY.md](THIRD-PARTY.md).
 
 ---
 
@@ -114,8 +120,10 @@ Dimusiz is a music player for Windows that plays from YouTube Music. No account 
 
 - A side column with the current song, its album, its artist and what comes next
 - A queue you can reorder, playlists, liked songs and history
-- Lyrics that follow the music, when LRCLIB has them
-- Import of public Spotify playlists and albums
+- Lyrics that follow the music, when LRCLIB or LyricsPlus has them
+- Downloads for listening without the internet
+- A full window player, playback speed, a sleep timer and listening stats
+- Import of Spotify playlists and albums, by link or CSV file
 - Updates that download by themselves
 
 **Install:** open the [latest release](https://github.com/nguyenlamduy11-del/dimusiz/releases/latest), download `Dimusiz-Setup.exe` under Assets and run it (Windows 10 or later, 64 bit). If Windows shows "Windows protected your PC", choose More info, then Run anyway. The app is not code signed yet, so PCs with Smart App Control turned on may block it completely. The app then installs and opens by itself.
